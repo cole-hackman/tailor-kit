@@ -1,0 +1,26 @@
+.env
+.DS_Store
+__pycache__/
+.pytest_cache/
+*.log
+
+# Role folders hold sent resumes and personal application data
+0 Pending Customization/
+1 Pending Submission/
+2 Submitted/
+3 Archived/
+
+# Build output
+resumes/**/*.pdf
+apply/simplify/
+jobs/inbox/
+app/node_modules/
+app/out/
+app/release/
+*.tsbuildinfo
+
+# Local only
+applications/.tracker.lock
+applications/private/
+scripts/jobfeed/secrets/
+scripts/jobfeed/runs/

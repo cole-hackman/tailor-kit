@@ -1,0 +1,298 @@
+{
+ "url": "https://job-boards.greenhouse.io/parallel/jobs/5275719007",
+ "ats": "greenhouse",
+ "run_fill": {
+  "filled": [
+   "first_name",
+   "last_name",
+   "email",
+   "country",
+   "phone",
+   "school--0",
+   "degree--0",
+   "discipline--0",
+   "start-year--0",
+   "end-year--0",
+   "question_13241398007",
+   "question_13241400007",
+   "question_13241401007"
+  ],
+  "skipped": [],
+  "errors": []
+ },
+ "dump": [
+  {
+   "id": "resume",
+   "label": "Resume/CV",
+   "type": "file",
+   "required": false,
+   "value": "Avery_Quinn_Resume.pdf"
+  },
+  {
+   "id": "cover_letter",
+   "label": "Cover Letter",
+   "type": "file",
+   "required": false,
+   "value": ""
+  },
+  {
+   "id": "first_name",
+   "label": "First Name",
+   "type": "text",
+   "required": true,
+   "value": "Testy"
+  },
+  {
+   "id": "last_name",
+   "label": "Last Name",
+   "type": "text",
+   "required": true,
+   "value": "Fixture"
+  },
+  {
+   "id": "preferred_name",
+   "label": "Preferred First Name",
+   "type": "text",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "email",
+   "label": "Email",
+   "type": "text",
+   "required": true,
+   "value": "fixture.test@example.com"
+  },
+  {
+   "id": "country",
+   "label": "Country",
+   "type": "combobox",
+   "required": false,
+   "value": "+1"
+  },
+  {
+   "id": "phone",
+   "label": "Phone",
+   "type": "phone",
+   "required": false,
+   "value": "555-0100"
+  },
+  {
+   "id": "school--0",
+   "label": "School",
+   "type": "combobox",
+   "required": true,
+   "value": "Example State University"
+  },
+  {
+   "id": "degree--0",
+   "label": "Degree",
+   "type": "combobox",
+   "required": true,
+   "value": "Bachelor's Degree"
+  },
+  {
+   "id": "discipline--0",
+   "label": "Discipline",
+   "type": "combobox",
+   "required": true,
+   "value": "Computer Science"
+  },
+  {
+   "id": "start-year--0",
+   "label": "Start date year",
+   "type": "number",
+   "required": true,
+   "value": "2023"
+  },
+  {
+   "id": "end-year--0",
+   "label": "End date year",
+   "type": "number",
+   "required": true,
+   "value": "2027"
+  },
+  {
+   "id": "question_13241398007",
+   "label": "LinkedIn Profile",
+   "type": "text",
+   "required": false,
+   "value": "https://www.linkedin.com/in/example"
+  },
+  {
+   "id": "question_13241399007",
+   "label": "Website",
+   "type": "text",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "question_13241400007",
+   "label": "Where are you currently located?",
+   "type": "text",
+   "required": true,
+   "value": "fixture answer"
+  },
+  {
+   "id": "question_13241401007",
+   "label": "When would you be available to start a summer internship?",
+   "type": "text",
+   "required": true,
+   "value": "fixture answer"
+  },
+  {
+   "id": "question_13241402007",
+   "label": "Will you now or in the future require sponsorship or transfers for employment visa status (e.g., H-1B, TN, F-1 OPT, etc.)?",
+   "type": "combobox",
+   "required": true,
+   "value": null
+  }
+ ],
+ "upload": {
+  "file": "Avery_Quinn_Resume.pdf",
+  "chip_visible": true,
+  "target_id": "resume"
+ },
+ "results": [
+  {
+   "id": "first_name",
+   "expected": "Testy",
+   "actual": "Testy",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "last_name",
+   "expected": "Fixture",
+   "actual": "Fixture",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "preferred_name",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "email",
+   "expected": "fixture.test@example.com",
+   "actual": "fixture.test@example.com",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "country",
+   "expected": "United States +1",
+   "actual": "+1",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "phone",
+   "expected": "555-0100",
+   "actual": "555-0100",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "resume",
+   "expected": "Avery_Quinn_Resume.pdf",
+   "actual": "Avery_Quinn_Resume.pdf",
+   "ok": true,
+   "status": "file"
+  },
+  {
+   "id": "school--0",
+   "expected": "Example State University",
+   "actual": "Example State University",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "degree--0",
+   "expected": "Bachelor's Degree",
+   "actual": "Bachelor's Degree",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "discipline--0",
+   "expected": "Computer Science",
+   "actual": "Computer Science",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "start-year--0",
+   "expected": "2023",
+   "actual": "2023",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "end-year--0",
+   "expected": "2027",
+   "actual": "2027",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "question_13241398007",
+   "expected": "https://www.linkedin.com/in/example",
+   "actual": "https://www.linkedin.com/in/example",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "question_13241399007",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "question_13241400007",
+   "expected": "fixture answer",
+   "actual": "fixture answer",
+   "ok": true,
+   "status": "free_response",
+   "filled": true
+  },
+  {
+   "id": "question_13241401007",
+   "expected": "fixture answer",
+   "actual": "fixture answer",
+   "ok": true,
+   "status": "free_response",
+   "filled": true
+  },
+  {
+   "id": "question_13241402007",
+   "status": "eligibility",
+   "filled": false
+  }
+ ],
+ "mismatches": 0,
+ "url_now": "https://job-boards.greenhouse.io/parallel/jobs/5275719007",
+ "thanks_text": [],
+ "screenshot": "apply/fixtures/shots/greenhouse/greenhouse-fixture-fill.png",
+ "challenge": {
+  "frames": [
+   {
+    "src": "https://www.recaptcha.net/recaptcha/enterprise/anchor?ar=1&k",
+    "visible": true
+   }
+  ],
+  "markers": 1,
+  "visibleFrames": 1
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "LaTeX Resume Studio \u2014 Job Capture",
+  "version": "0.2.0",
+  "description": "Capture job descriptions into LaTeX Resume Studio, autofill application forms from your resume, and see which jobs you've already applied to.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "contextMenus",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "http://localhost/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Capture job \u2192 LaTeX Resume Studio",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "options_page": "options.html",
+  "commands": {
+    "autofill": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+F",
+        "mac": "Command+Shift+F"
+      },
+      "description": "Autofill this application form from my resume"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "autofill.js",
+        "extractor.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+% Cover letter template. Restyle it once to taste, then leave it alone.
+% Filled by scripts/cover_letter.py: name and contact from config/candidate.json,
+% then the date, address, greeting and body slots below.
+\documentclass[letterpaper,11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{parskip}
+\ifdefined\pdfgentounicode\input{glyphtounicode}\pdfgentounicode=1\fi
+\pagestyle{empty}
+\setlength{\parskip}{10pt}
+\linespread{1.08}
+\begin{document}
+\begin{center}
+    {\Huge \scshape \textbf{<<NAME>>}} \\ \vspace{4pt}
+    \small <<CONTACT1>> \\
+    \small <<CONTACT2>>
+\end{center}
+\vspace{2pt}\hrule\vspace{14pt}
+
+<<DATE>>
+
+<<ADDRESS>>
+
+<<GREETING>>
+
+<<BODY>>
+
+Sincerely, \\
+<<NAME>>
+\end{document}

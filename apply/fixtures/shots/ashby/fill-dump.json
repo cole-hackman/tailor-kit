@@ -1,0 +1,559 @@
+{
+ "url": "https://jobs.ashbyhq.com/1password/bef2e88e-9590-467d-8ba6-821b30529003/application",
+ "ats": "ashby",
+ "run_fill": {
+  "filled": [
+   "_systemfield_name",
+   "565a2cf2-a6da-46e5-a108-d0d68aed12e1",
+   "_systemfield_email",
+   "27eb9c77-2135-4314-8473-e8dd4ceadf8d",
+   "_systemfield_location",
+   "36bd7d34-c19a-401f-891a-e3babb2eda22",
+   "dde6b32c-2426-421b-acbe-412ec5e0043d",
+   "b48aac15-74ab-4667-baa1-e13a41776f52",
+   "45c8c550-632e-4b17-b861-0676264fcf1f",
+   "9b4dada6-1490-46cf-ac64-60aaf513e3a8",
+   "cf67b911-e764-44bd-9fdf-107da80d2c39",
+   "093df93d-52e9-4e23-b002-d67ee816c94b",
+   "ea012a1e-cbcc-48c3-8dad-ea328e6483be",
+   "cd4f19a1-a929-4936-a20c-dcd9fced556f",
+   "cf5cffbb-5e5a-4f16-ae7e-cc060191403c",
+   "0bcb278d-9475-4a52-8102-dac2deeb1e01"
+  ],
+  "skipped": [],
+  "errors": []
+ },
+ "dump": [
+  {
+   "id": "_systemfield_resume",
+   "label": "Resume",
+   "type": "file",
+   "required": true,
+   "value": "Avery_Quinn_Resume.pdf"
+  },
+  {
+   "id": "_systemfield_name",
+   "label": "Full Name",
+   "type": "text",
+   "required": true,
+   "value": "Testy Fixture"
+  },
+  {
+   "id": "565a2cf2-a6da-46e5-a108-d0d68aed12e1",
+   "label": "Pronouns",
+   "type": "text",
+   "required": false,
+   "value": "fixture answer"
+  },
+  {
+   "id": "_systemfield_email",
+   "label": "Email",
+   "type": "email",
+   "required": true,
+   "value": "fixture.test@example.com"
+  },
+  {
+   "id": "27eb9c77-2135-4314-8473-e8dd4ceadf8d",
+   "label": "Phone Number",
+   "type": "phone",
+   "required": true,
+   "value": "555-0100"
+  },
+  {
+   "id": "_systemfield_location",
+   "label": "Current Location",
+   "type": "location",
+   "required": true,
+   "value": "San Francisco, California, United States"
+  },
+  {
+   "id": "36bd7d34-c19a-401f-891a-e3babb2eda22",
+   "label": "Current Company",
+   "type": "text",
+   "required": false,
+   "value": "fixture answer"
+  },
+  {
+   "id": "dde6b32c-2426-421b-acbe-412ec5e0043d",
+   "label": "LinkedIn URL",
+   "type": "text",
+   "required": false,
+   "value": "https://www.linkedin.com/in/example"
+  },
+  {
+   "id": "c13b92b1-d331-41d5-bc8a-29e349979df5",
+   "label": "X (formerly Twitter) URL",
+   "type": "text",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "50652560-d37a-442e-b877-3128b25637e7",
+   "label": "GitHub URL",
+   "type": "text",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "ad44b653-d194-4fe7-949c-a16103f3faf4",
+   "label": "Portfolio URL",
+   "type": "text",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "64f96a5f-3205-4978-b2e1-d2cbf66e7cea",
+   "label": "Other website",
+   "type": "text",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "31529eab-cf2a-473b-b949-7584916bcd69",
+   "label": "Are you currently enrolled at an educational institution (e.g. college, university, bootcamp)?",
+   "type": "yesno",
+   "required": true,
+   "value": null
+  },
+  {
+   "id": "b48aac15-74ab-4667-baa1-e13a41776f52",
+   "label": "Which institution do you attend? If your institution is not listed, please select 'Other' and skip to the next question.",
+   "type": "combobox",
+   "required": true,
+   "value": "Other"
+  },
+  {
+   "id": "e17571fe-cbae-4d2c-8839-7d891abde67b",
+   "label": "If your institution was not listed in the previous question, please enter it here.",
+   "type": "text",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "45c8c550-632e-4b17-b861-0676264fcf1f",
+   "label": "Anticipated graduation date",
+   "type": "date",
+   "required": true,
+   "value": "06/2027"
+  },
+  {
+   "id": "9b4dada6-1490-46cf-ac64-60aaf513e3a8",
+   "label": "What brought you to this job posting",
+   "type": "combobox",
+   "required": true,
+   "value": "LinkedIn Jobs"
+  },
+  {
+   "id": "106f3934-8127-4f55-b41d-84fbc1cb9c0c",
+   "label": "If you responded \"other\" to the question above, let us know how you found this job posting",
+   "type": "textarea",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "27400c35-ad56-4732-b278-4f183625d055",
+   "label": "Do you live in, and are you legally authorized to work in the countries listed in the job posting? This role requires you to already be legally authorized to work in the countries listed in the job posting and 1Password will not be offering work authorization or relocation assistance.",
+   "type": "yesno",
+   "required": true,
+   "value": null
+  },
+  {
+   "id": "cf67b911-e764-44bd-9fdf-107da80d2c39",
+   "label": "Do you have experience in cybersecurity SaaS?",
+   "type": "yesno",
+   "required": false,
+   "value": "No"
+  },
+  {
+   "id": "c47a2169-2319-410a-ab31-6e77afe21156",
+   "label": "I understand that 1Password offers of employment are conditional on satisfactory completion of a background check.",
+   "type": "checkbox",
+   "required": true,
+   "value": null
+  },
+  {
+   "id": "093df93d-52e9-4e23-b002-d67ee816c94b",
+   "label": "Additional Information",
+   "type": "textarea",
+   "required": false,
+   "value": "fixture answer"
+  },
+  {
+   "id": "92539121-d5d7-41a1-b16a-8d5ac9940d9f",
+   "label": "Helping you bring your best self to the recruitment process means a lot to us. Other than your ethnicity, gender, and disability status (survey below), is there anything you would like to share with us, or information to help us accommodate you?",
+   "type": "textarea",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "ea012a1e-cbcc-48c3-8dad-ea328e6483be",
+   "label": "Which tools have you used in the past for tracking progress on projects?",
+   "type": "textarea",
+   "required": true,
+   "value": "fixture answer"
+  },
+  {
+   "id": "cd4f19a1-a929-4936-a20c-dcd9fced556f",
+   "label": "Can you share an example of a project you lead - what was the purpose of the project and what goals did you set for it? Did you meet those goals?",
+   "type": "textarea",
+   "required": true,
+   "value": "fixture answer"
+  },
+  {
+   "id": "cf5cffbb-5e5a-4f16-ae7e-cc060191403c",
+   "label": "What are some ways you would effectively communicate in a situation where you had multiple stakeholders from different parts of the company?",
+   "type": "textarea",
+   "required": true,
+   "value": "fixture answer"
+  },
+  {
+   "id": "0bcb278d-9475-4a52-8102-dac2deeb1e01",
+   "label": "What brought you to this job posting",
+   "type": "combobox",
+   "required": true,
+   "value": "LinkedIn Jobs"
+  },
+  {
+   "id": "5c6225d3-a122-4769-8dd2-dd45f5762b4f",
+   "label": "If you responded \"other\" to the question above, let us know how you found this job posting",
+   "type": "textarea",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "ea1516e5-f4da-40be-b3f9-8a1f66ebba47",
+   "label": "Are you a former 1Password employee?",
+   "type": "yesno",
+   "required": true,
+   "value": null
+  },
+  {
+   "id": "eb634a92-9aca-4245-9807-043caa84840e",
+   "label": "This role requires you to already be legally authorized to work in the countries listed in the job posting and 1Password will not be offering work authorization, relocation assistance, or sponsorship/transferring of a visa. Do you live in, and are you legally authorized to work in the countries listed in the job posting?",
+   "type": "yesno",
+   "required": true,
+   "value": null
+  },
+  {
+   "id": "9fac80b8-e39d-408a-a5c5-7296b2b61538",
+   "label": "Interested in learning more about exciting careers at 1Password? Check this box to sign up. You can unsubscribe at any time.",
+   "type": "checkbox",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "aabdaff4-8bad-45e1-8121-b589277688c7",
+   "label": "How do you identify your racial or ethnic background?",
+   "type": "multicheck",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "50ea5f07-0f48-4ad6-b9f1-6bb886f58c6d",
+   "label": "Do you identify as transgender?",
+   "type": "radio",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "6d3cd940-f7e3-4cf7-9cfd-1e4ef0407386",
+   "label": "Which option best describes your gender identity?",
+   "type": "radio",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "9e305fc2-c304-4191-a65b-cd230860b031",
+   "label": "Do you identify as a member of the LGBTQ2S+ (Lesbian, Gay, Bisexual, Transgender, Queer, Two-Spirit) community?",
+   "type": "radio",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "4b4eb899-89c4-4319-bf0e-4cb02fac8615",
+   "label": "Do you identify as having a disability?",
+   "type": "radio",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "cae3b8c5-accb-4bdd-a17d-f98cd0d56358",
+   "label": "Are you a current or previously serving member in the military or armed forces? If so, what capacity?",
+   "type": "radio",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "_systemfield_data_consent_ack",
+   "label": "",
+   "type": "checkbox",
+   "required": false,
+   "value": null
+  }
+ ],
+ "upload": {
+  "file": "Avery_Quinn_Resume.pdf",
+  "chip_visible": true,
+  "target_id": "_systemfield_resume"
+ },
+ "results": [
+  {
+   "id": "_systemfield_resume",
+   "expected": "Avery_Quinn_Resume.pdf",
+   "actual": "Avery_Quinn_Resume.pdf",
+   "ok": true,
+   "status": "file"
+  },
+  {
+   "id": "_systemfield_name",
+   "expected": "Testy Fixture",
+   "actual": "Testy Fixture",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "565a2cf2-a6da-46e5-a108-d0d68aed12e1",
+   "expected": "fixture answer",
+   "actual": "fixture answer",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "_systemfield_email",
+   "expected": "fixture.test@example.com",
+   "actual": "fixture.test@example.com",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "27eb9c77-2135-4314-8473-e8dd4ceadf8d",
+   "expected": "555-0100",
+   "actual": "555-0100",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "_systemfield_location",
+   "expected": "San Francisco, California, United States",
+   "actual": "San Francisco, California, United States",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "36bd7d34-c19a-401f-891a-e3babb2eda22",
+   "expected": "fixture answer",
+   "actual": "fixture answer",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "dde6b32c-2426-421b-acbe-412ec5e0043d",
+   "expected": "https://www.linkedin.com/in/example",
+   "actual": "https://www.linkedin.com/in/example",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "c13b92b1-d331-41d5-bc8a-29e349979df5",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "50652560-d37a-442e-b877-3128b25637e7",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "ad44b653-d194-4fe7-949c-a16103f3faf4",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "64f96a5f-3205-4978-b2e1-d2cbf66e7cea",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "31529eab-cf2a-473b-b949-7584916bcd69",
+   "status": "eligibility",
+   "filled": false
+  },
+  {
+   "id": "b48aac15-74ab-4667-baa1-e13a41776f52",
+   "expected": "Other",
+   "actual": "Other",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "e17571fe-cbae-4d2c-8839-7d891abde67b",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "45c8c550-632e-4b17-b861-0676264fcf1f",
+   "expected": "06/2027",
+   "actual": "06/2027",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "9b4dada6-1490-46cf-ac64-60aaf513e3a8",
+   "expected": "LinkedIn Jobs",
+   "actual": "LinkedIn Jobs",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "106f3934-8127-4f55-b41d-84fbc1cb9c0c",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "27400c35-ad56-4732-b278-4f183625d055",
+   "status": "eligibility",
+   "filled": false
+  },
+  {
+   "id": "cf67b911-e764-44bd-9fdf-107da80d2c39",
+   "expected": "No",
+   "actual": "No",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "c47a2169-2319-410a-ab31-6e77afe21156",
+   "status": "ask",
+   "filled": false
+  },
+  {
+   "id": "093df93d-52e9-4e23-b002-d67ee816c94b",
+   "expected": "fixture answer",
+   "actual": "fixture answer",
+   "ok": true,
+   "status": "free_response",
+   "filled": true
+  },
+  {
+   "id": "92539121-d5d7-41a1-b16a-8d5ac9940d9f",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "ea012a1e-cbcc-48c3-8dad-ea328e6483be",
+   "expected": "fixture answer",
+   "actual": "fixture answer",
+   "ok": true,
+   "status": "free_response",
+   "filled": true
+  },
+  {
+   "id": "cd4f19a1-a929-4936-a20c-dcd9fced556f",
+   "expected": "fixture answer",
+   "actual": "fixture answer",
+   "ok": true,
+   "status": "free_response",
+   "filled": true
+  },
+  {
+   "id": "cf5cffbb-5e5a-4f16-ae7e-cc060191403c",
+   "expected": "fixture answer",
+   "actual": "fixture answer",
+   "ok": true,
+   "status": "free_response",
+   "filled": true
+  },
+  {
+   "id": "0bcb278d-9475-4a52-8102-dac2deeb1e01",
+   "expected": "LinkedIn Jobs",
+   "actual": "LinkedIn Jobs",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "5c6225d3-a122-4769-8dd2-dd45f5762b4f",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "ea1516e5-f4da-40be-b3f9-8a1f66ebba47",
+   "status": "eligibility",
+   "filled": false
+  },
+  {
+   "id": "eb634a92-9aca-4245-9807-043caa84840e",
+   "status": "eligibility",
+   "filled": false
+  },
+  {
+   "id": "9fac80b8-e39d-408a-a5c5-7296b2b61538",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "aabdaff4-8bad-45e1-8121-b589277688c7",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "50ea5f07-0f48-4ad6-b9f1-6bb886f58c6d",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "6d3cd940-f7e3-4cf7-9cfd-1e4ef0407386",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "9e305fc2-c304-4191-a65b-cd230860b031",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "4b4eb899-89c4-4319-bf0e-4cb02fac8615",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "cae3b8c5-accb-4bdd-a17d-f98cd0d56358",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "_systemfield_data_consent_ack",
+   "status": "ask",
+   "filled": false
+  }
+ ],
+ "mismatches": 0,
+ "url_now": "https://jobs.ashbyhq.com/1password/bef2e88e-9590-467d-8ba6-821b30529003/application",
+ "thanks_text": [],
+ "screenshot": "apply/fixtures/shots/ashby/ashby-fixture-fill.png",
+ "challenge": {
+  "frames": [
+   {
+    "src": "https://www.recaptcha.net/recaptcha/enterprise/anchor?ar=1&k",
+    "visible": false
+   },
+   {
+    "src": "https://www.recaptcha.net/recaptcha/enterprise/bframe?hl=en&",
+    "visible": false
+   }
+  ],
+  "markers": 1,
+  "visibleFrames": 0
+ }
+}

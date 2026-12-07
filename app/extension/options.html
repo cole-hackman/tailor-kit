@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      :root { color-scheme: dark; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        background: #12151d;
+        color: #e6e8ee;
+        max-width: 520px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+      h1 { font-size: 18px; }
+      label {
+        display: block;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: #6b7284;
+        margin: 16px 0 6px;
+        font-weight: 600;
+      }
+      input {
+        width: 100%;
+        padding: 9px 10px;
+        background: #0f1115;
+        border: 1px solid #262b38;
+        border-radius: 7px;
+        color: #e6e8ee;
+        font-size: 13px;
+        box-sizing: border-box;
+      }
+      button {
+        margin-top: 18px;
+        padding: 9px 16px;
+        border: none;
+        border-radius: 7px;
+        background: #6d8bff;
+        color: #fff;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .hint { font-size: 12px; color: #9aa1b2; line-height: 1.6; }
+      .ok { color: #4ec98f; margin-left: 10px; font-size: 12px; }
+      code { background: #0f1115; padding: 2px 5px; border-radius: 4px; }
+    </style>
+  </head>
+  <body>
+    <h1>LaTeX Resume Studio — Connection</h1>
+    <p class="hint">
+      Open <strong>LaTeX Resume Studio</strong> → <strong>Settings</strong> →
+      <strong>Browser Capture Extension</strong>, then copy the Bridge URL and Pairing
+      Token here.
+    </p>
+    <label>Bridge URL</label>
+    <input id="bridgeUrl" placeholder="http://127.0.0.1:47615" />
+    <label>Pairing Token</label>
+    <input id="token" placeholder="paste token from the app" />
+    <div>
+      <button id="save">Save</button>
+      <span class="ok" id="saved"></span>
+    </div>
+    <p class="hint" style="margin-top: 24px">
+      The app must be running with the bridge enabled. Everything stays on
+      <code>127.0.0.1</code> — nothing is sent to the internet.
+    </p>
+    <p class="hint">
+      <strong>Autofill</strong> reads your name, contact details, education, and
+      most recent role from the app to fill application forms. That data leaves
+      the app only over this local connection, and only when you click Autofill
+      or press <code>⌘⇧F</code>.
+    </p>
+    <script src="options.js"></script>
+  </body>
+</html>

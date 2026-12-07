@@ -1,0 +1,135 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\ifdefined\pdfgentounicode\input{glyphtounicode}\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\ifdefined\pdfgentounicode\pdfgentounicode=1\fi
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Avery Quinn} \\ \vspace{3pt}
+    \small Portland, OR $|$ 555-0142 $|$ avery.quinn@example.com $|$ example.com/avery \\
+    \small linkedin.com/in/example-avery-quinn $|$ github.com/example-avery-quinn
+\end{center}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Example State University}{Portland, OR}
+      {Bachelor of Science in Computer Science}{Sep. 2023 -- Jun. 2027}
+    \resumeItemListStart
+      \resumeItem{GPA: 3.71. Coursework: Data Structures, Databases, Operating Systems, Software Engineering.}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Engineering Intern}{Jun. 2026 -- Sep. 2026}
+      {Acme Logistics}{Portland, OR}
+      \resumeItemListStart
+        \resumeItem{Found that dispatchers re-entered every delivery exception by hand, then built a Python service that parsed carrier status emails into tickets, cutting manual entry for 4 of 6 carriers.}
+        \resumeItem{Added a PostgreSQL index and query rewrite to the shipment search API after profiling slow requests, bringing p95 latency from 1.8 s to 420 ms on a full-size staging copy of the shipment dataset.}
+        \resumeItem{Wrote 140 pytest cases around the parser and set them to run in GitHub Actions on every pull request, so carrier format changes failed in CI instead of surfacing as missing tickets in dispatch.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Student Web Developer}{Jan. 2025 -- Present}
+      {Example State University Library}{Portland, OR}
+      \resumeItemListStart
+        \resumeItem{Rebuilt the study-room booking page in React with keyboard navigation and screen-reader labels, after an accessibility review flagged the old form as unusable for anyone navigating without a mouse or with a screen reader.}
+        \resumeItem{Maintain the library's Django site with one other student developer, shipping fixes from a shared issue queue that the reference desk staff use to report broken pages, links, and forms.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Budget Buddy} $|$ \emph{TypeScript, Next.js, SQLite}}{Feb. 2025 -- Present}
+          \resumeItemListStart
+            \resumeItem{Built a budgeting web app that imports bank CSV exports and sorts transactions into categories with user-editable rules, used weekly by 35 classmates to track rent, groceries, and shared bills.}
+            \resumeItem{Wrote the rule engine as a pure TypeScript module with Vitest tests so new import formats could be added without touching the UI, and each format arrived with its own fixture file and test cases.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Trailhead Maps} $|$ \emph{Python, FastAPI, Leaflet}}{Sep. 2024 -- Dec. 2024}
+          \resumeItemListStart
+            \resumeItem{Built a map of 120 local trailheads with parking and accessibility notes, pulling public park data into a FastAPI backend and a Leaflet front end that works on phones at the trailhead.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, TypeScript/JavaScript, SQL, Java} \\
+     \textbf{Frameworks}{: React, Next.js, Django, FastAPI} \\
+     \textbf{Tools}{: PostgreSQL, SQLite, Git, GitHub Actions, pytest, Vitest, Docker}
+    }}
+ \end{itemize}
+
+\end{document}

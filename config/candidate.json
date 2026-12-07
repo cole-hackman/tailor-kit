@@ -1,0 +1,40 @@
+{
+  "_comment": "Who the pipeline is for. Every script reads names and paths from here. The values below are a fictional example candidate; replace them with your own.",
+  "name": "Avery Quinn",
+  "file_prefix": "Avery_Quinn",
+  "contact": {
+    "location": "Portland, OR",
+    "phone": "555-0142",
+    "email": "avery.quinn@example.com",
+    "website": "example.com/avery",
+    "linkedin": "linkedin.com/in/example-avery-quinn",
+    "github": "github.com/example-avery-quinn"
+  },
+  "masters": {
+    "swe": "resumes/master/resume_swe.tex",
+    "pm": "resumes/master/resume_pm.tex"
+  },
+  "simplify_bench": {
+    "_comment": "Extra roles for the Simplify profile that a master omits: {title, company, location, dates, ids: [catalog IDs]}.",
+    "swe": [],
+    "pm": []
+  },
+  "audit_watchlist": "production|productioniz|deployed|adoption rate|launched|revenue|patent|published",
+  "bounds": [
+    {
+      "_comment": "Claims a catalog entry may never make. verify-answers.py checks sentences that cite this section or name the entry.",
+      "entry": "Acme Logistics",
+      "section": "3.1",
+      "forbidden": [
+        [
+          "\\bproduction\\b|\\bshipped to customers\\b",
+          "Acme work stayed in staging (catalog §1d)"
+        ],
+        [
+          "\\bled\\b|\\bmanaged\\b",
+          "no leadership claim at Acme (catalog §1d)"
+        ]
+      ]
+    }
+  ]
+}

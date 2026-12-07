@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>Interlock fixture</title>
+<form id="f" action="/never" method="post"><input name="a" value="1">
+<button type="button" id="handler" onclick="this.form.requestSubmit()">Next</button>
+<button id="sub">Submit</button></form>
+<script>window.__sent=0;document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();window.__sent++});</script>

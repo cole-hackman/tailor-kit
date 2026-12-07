@@ -1,0 +1,335 @@
+{
+ "url": "https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0/apply",
+ "ats": "lever",
+ "run_fill": {
+  "filled": [
+   "name",
+   "email",
+   "phone",
+   "location",
+   "org",
+   "urls[LinkedIn]",
+   "cards[3da58b41-acf5-40a1-945e-c7f047ef8050][field0]",
+   "cards[037683ac-0e2a-4adf-82d9-49bd682697cc][field0]",
+   "cards[026d7ce7-7ca4-44ed-9db6-1c7857707f0e][field0]",
+   "cards[c58728ca-3a96-40b6-9622-d70019b01176][field0]",
+   "comments"
+  ],
+  "skipped": [],
+  "errors": []
+ },
+ "dump": [
+  {
+   "id": "resume",
+   "label": "Resume/CV",
+   "type": "file",
+   "required": true,
+   "value": "AVERY_QUINN_RESUME.PDF"
+  },
+  {
+   "id": "name",
+   "label": "Full name",
+   "type": "text",
+   "required": true,
+   "value": "Testy Fixture"
+  },
+  {
+   "id": "email",
+   "label": "Email",
+   "type": "email",
+   "required": true,
+   "value": "fixture.test@example.com"
+  },
+  {
+   "id": "phone",
+   "label": "Phone",
+   "type": "phone",
+   "required": false,
+   "value": "555-0100"
+  },
+  {
+   "id": "location",
+   "label": "Current location",
+   "type": "location",
+   "required": true,
+   "value": "San Francisco, CA, USA"
+  },
+  {
+   "id": "org",
+   "label": "Current company",
+   "type": "text",
+   "required": false,
+   "value": "fixture answer"
+  },
+  {
+   "id": "urls[LinkedIn]",
+   "label": "LinkedIn URL",
+   "type": "text",
+   "required": false,
+   "value": "https://www.linkedin.com/in/example"
+  },
+  {
+   "id": "urls[GitHub]",
+   "label": "GitHub URL",
+   "type": "text",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "urls[Portfolio]",
+   "label": "Portfolio URL",
+   "type": "text",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "cards[a69a985a-eae9-4c14-90fb-b5a4b891523e][field0]",
+   "label": "Language Skill(s) (Check all that apply)",
+   "type": "multicheck",
+   "required": true,
+   "value": null
+  },
+  {
+   "id": "cards[a69a985a-eae9-4c14-90fb-b5a4b891523e][field1]",
+   "label": "Preferred Name | What would you like us to call you?",
+   "type": "text",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "cards[a69a985a-eae9-4c14-90fb-b5a4b891523e][field2]",
+   "label": "Name Pronunciation | How do you pronounce your name?",
+   "type": "text",
+   "required": false,
+   "value": null
+  },
+  {
+   "id": "cards[1c719ca9-5069-4afe-9e82-39ca420e0edb][field0]",
+   "label": "Are you legally authorized to work in the country for which you are applying?",
+   "type": "radio",
+   "required": true,
+   "value": null
+  },
+  {
+   "id": "cards[1c719ca9-5069-4afe-9e82-39ca420e0edb][field1]",
+   "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, etc.)?",
+   "type": "radio",
+   "required": true,
+   "value": null
+  },
+  {
+   "id": "cards[3da58b41-acf5-40a1-945e-c7f047ef8050][field0]",
+   "label": "Which university are you currently attending or did you last attend? Please select \"Other (School Not Listed)\" if your school is not listed.",
+   "type": "select",
+   "required": true,
+   "value": "Example State University"
+  },
+  {
+   "id": "cards[037683ac-0e2a-4adf-82d9-49bd682697cc][field0]",
+   "label": "Please tell us how you heard about this internship opportunity.",
+   "type": "select",
+   "required": true,
+   "value": "BuiltIn"
+  },
+  {
+   "id": "cards[026d7ce7-7ca4-44ed-9db6-1c7857707f0e][field0]",
+   "label": "Please include your intended graduation year for the degree or relevant learning program that you are currently pursuing or have completed.",
+   "type": "select",
+   "required": true,
+   "value": "2027"
+  },
+  {
+   "id": "cards[c58728ca-3a96-40b6-9622-d70019b01176][field0]",
+   "label": "Please include your intended graduation month for the degree or relevant learning program that you are currently pursuing or have completed.",
+   "type": "select",
+   "required": true,
+   "value": "June"
+  },
+  {
+   "id": "cards[73796cde-fc01-4758-9002-c85155f3503d][field0]",
+   "label": "As part of our interview process, we may use AI notetakers to transcribe conversations for accuracy and efficiency. Please see our candidate privacy policy for more information on how we process your data. Your decision to opt in or out of this tooling will not impact your candidacy.",
+   "type": "radio",
+   "required": true,
+   "value": null
+  },
+  {
+   "id": "comments",
+   "label": "ADDITIONAL INFORMATION",
+   "type": "textarea",
+   "required": false,
+   "value": "fixture answer"
+  },
+  {
+   "id": "consent[marketing]",
+   "label": "Palantir Technologies has my consent to contact me about future job opportunities.",
+   "type": "checkbox",
+   "required": false,
+   "value": null
+  }
+ ],
+ "upload": {
+  "file": "Avery_Quinn_Resume.pdf",
+  "chip_visible": true,
+  "target_id": "resume"
+ },
+ "results": [
+  {
+   "id": "resume",
+   "expected": "Avery_Quinn_Resume.pdf",
+   "actual": "AVERY_QUINN_RESUME.PDF",
+   "ok": true,
+   "status": "file"
+  },
+  {
+   "id": "name",
+   "expected": "Testy Fixture",
+   "actual": "Testy Fixture",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "email",
+   "expected": "fixture.test@example.com",
+   "actual": "fixture.test@example.com",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "phone",
+   "expected": "555-0100",
+   "actual": "555-0100",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "location",
+   "expected": "San Francisco, CA, USA",
+   "actual": "San Francisco, CA, USA",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "org",
+   "expected": "fixture answer",
+   "actual": "fixture answer",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "urls[LinkedIn]",
+   "expected": "https://www.linkedin.com/in/example",
+   "actual": "https://www.linkedin.com/in/example",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "urls[GitHub]",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "urls[Portfolio]",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "cards[a69a985a-eae9-4c14-90fb-b5a4b891523e][field0]",
+   "status": "ask",
+   "filled": false
+  },
+  {
+   "id": "cards[a69a985a-eae9-4c14-90fb-b5a4b891523e][field1]",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "cards[a69a985a-eae9-4c14-90fb-b5a4b891523e][field2]",
+   "status": "skip",
+   "filled": false
+  },
+  {
+   "id": "cards[1c719ca9-5069-4afe-9e82-39ca420e0edb][field0]",
+   "status": "eligibility",
+   "filled": false
+  },
+  {
+   "id": "cards[1c719ca9-5069-4afe-9e82-39ca420e0edb][field1]",
+   "status": "eligibility",
+   "filled": false
+  },
+  {
+   "id": "cards[3da58b41-acf5-40a1-945e-c7f047ef8050][field0]",
+   "expected": "Example State University",
+   "actual": "Example State University",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "cards[037683ac-0e2a-4adf-82d9-49bd682697cc][field0]",
+   "expected": "BuiltIn",
+   "actual": "BuiltIn",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "cards[026d7ce7-7ca4-44ed-9db6-1c7857707f0e][field0]",
+   "expected": "2027",
+   "actual": "2027",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "cards[c58728ca-3a96-40b6-9622-d70019b01176][field0]",
+   "expected": "June",
+   "actual": "June",
+   "ok": true,
+   "status": "mapped",
+   "filled": true
+  },
+  {
+   "id": "cards[73796cde-fc01-4758-9002-c85155f3503d][field0]",
+   "status": "ask",
+   "filled": false
+  },
+  {
+   "id": "comments",
+   "expected": "fixture answer",
+   "actual": "fixture answer",
+   "ok": true,
+   "status": "free_response",
+   "filled": true
+  },
+  {
+   "id": "consent[marketing]",
+   "status": "skip",
+   "filled": false
+  }
+ ],
+ "mismatches": 0,
+ "url_now": "https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0/apply",
+ "thanks_text": [],
+ "screenshot": "apply/fixtures/shots/lever/lever-fixture-fill.png",
+ "challenge": {
+  "frames": [
+   {
+    "src": "https://newassets.hcaptcha.com/captcha/v1/3b71cbe0d677f40e17",
+    "visible": false
+   },
+   {
+    "src": "https://newassets.hcaptcha.com/captcha/v1/3b71cbe0d677f40e17",
+    "visible": false
+   }
+  ],
+  "markers": 2,
+  "visibleFrames": 0
+ }
+}

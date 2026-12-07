@@ -1,0 +1,677 @@
+{
+  "generated": "2026-10-31",
+  "boards": [
+    {
+      "company": "1Password",
+      "ats": "ashby",
+      "token": "1password",
+      "jobs": 87,
+      "intern_jobs": 11
+    },
+    {
+      "company": "Affirm",
+      "ats": "greenhouse",
+      "token": "affirm",
+      "jobs": 245,
+      "intern_jobs": 13
+    },
+    {
+      "company": "Airbnb",
+      "ats": "greenhouse",
+      "token": "airbnb",
+      "jobs": 202,
+      "intern_jobs": 2
+    },
+    {
+      "company": "Airtable",
+      "ats": "greenhouse",
+      "token": "airtable",
+      "jobs": 5,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Anduril",
+      "ats": "greenhouse",
+      "token": "andurilindustries",
+      "jobs": 2567,
+      "intern_jobs": 48
+    },
+    {
+      "company": "Anthropic",
+      "ats": "greenhouse",
+      "token": "anthropic",
+      "jobs": 675,
+      "intern_jobs": 9
+    },
+    {
+      "company": "Applied Intuition",
+      "ats": "ashby",
+      "token": "applied",
+      "jobs": 322,
+      "intern_jobs": 19
+    },
+    {
+      "company": "Asana",
+      "ats": "greenhouse",
+      "token": "asana",
+      "jobs": 110,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Baseten",
+      "ats": "ashby",
+      "token": "baseten",
+      "jobs": 104,
+      "intern_jobs": 2
+    },
+    {
+      "company": "Benchling",
+      "ats": "ashby",
+      "token": "benchling",
+      "jobs": 55,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Brex",
+      "ats": "greenhouse",
+      "token": "brex",
+      "jobs": 263,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Character.AI",
+      "ats": "ashby",
+      "token": "character",
+      "jobs": 13,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Chime",
+      "ats": "greenhouse",
+      "token": "chime",
+      "jobs": 75,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Cloudflare",
+      "ats": "greenhouse",
+      "token": "cloudflare",
+      "jobs": 464,
+      "intern_jobs": 7
+    },
+    {
+      "company": "Cognition",
+      "ats": "ashby",
+      "token": "cognition",
+      "jobs": 106,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Cohere",
+      "ats": "ashby",
+      "token": "cohere",
+      "jobs": 122,
+      "intern_jobs": 5
+    },
+    {
+      "company": "Coinbase",
+      "ats": "greenhouse",
+      "token": "coinbase",
+      "jobs": 250,
+      "intern_jobs": 32
+    },
+    {
+      "company": "Cursor (Anysphere)",
+      "ats": "ashby",
+      "token": "cursor",
+      "jobs": 125,
+      "intern_jobs": 1
+    },
+    {
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "token": "databricks",
+      "jobs": 901,
+      "intern_jobs": 29
+    },
+    {
+      "company": "Datadog",
+      "ats": "greenhouse",
+      "token": "datadog",
+      "jobs": 397,
+      "intern_jobs": 7
+    },
+    {
+      "company": "Decagon",
+      "ats": "ashby",
+      "token": "decagon",
+      "jobs": 133,
+      "intern_jobs": 2
+    },
+    {
+      "company": "Discord",
+      "ats": "greenhouse",
+      "token": "discord",
+      "jobs": 41,
+      "intern_jobs": 0
+    },
+    {
+      "company": "DoorDash",
+      "ats": "greenhouse",
+      "token": "doordashusa",
+      "jobs": 439,
+      "intern_jobs": 12
+    },
+    {
+      "company": "DriveWealth",
+      "ats": "ashby",
+      "token": "drivewealth",
+      "jobs": 27,
+      "intern_jobs": 3
+    },
+    {
+      "company": "DriveWealth",
+      "ats": "greenhouse",
+      "token": "drivewealth",
+      "jobs": 26,
+      "intern_jobs": 3
+    },
+    {
+      "company": "Dropbox",
+      "ats": "greenhouse",
+      "token": "dropbox",
+      "jobs": 24,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Duolingo",
+      "ats": "greenhouse",
+      "token": "duolingo",
+      "jobs": 57,
+      "intern_jobs": 4
+    },
+    {
+      "company": "Elastic",
+      "ats": "greenhouse",
+      "token": "elastic",
+      "jobs": 407,
+      "intern_jobs": 4
+    },
+    {
+      "company": "ElevenLabs",
+      "ats": "ashby",
+      "token": "elevenlabs",
+      "jobs": 144,
+      "intern_jobs": 1
+    },
+    {
+      "company": "Faire",
+      "ats": "greenhouse",
+      "token": "faire",
+      "jobs": 67,
+      "intern_jobs": 2
+    },
+    {
+      "company": "Figma",
+      "ats": "greenhouse",
+      "token": "figma",
+      "jobs": 140,
+      "intern_jobs": 10
+    },
+    {
+      "company": "Fireworks AI",
+      "ats": "ashby",
+      "token": "fireworks",
+      "jobs": 90,
+      "intern_jobs": 3
+    },
+    {
+      "company": "Flexport",
+      "ats": "greenhouse",
+      "token": "flexport",
+      "jobs": 193,
+      "intern_jobs": 3
+    },
+    {
+      "company": "GitLab",
+      "ats": "greenhouse",
+      "token": "gitlab",
+      "jobs": 238,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Glean",
+      "ats": "greenhouse",
+      "token": "gleanwork",
+      "jobs": 127,
+      "intern_jobs": 1
+    },
+    {
+      "company": "Gusto",
+      "ats": "greenhouse",
+      "token": "gusto",
+      "jobs": 84,
+      "intern_jobs": 1
+    },
+    {
+      "company": "Harvey",
+      "ats": "ashby",
+      "token": "harvey",
+      "jobs": 381,
+      "intern_jobs": 8
+    },
+    {
+      "company": "Hebbia",
+      "ats": "ashby",
+      "token": "hebbia-ai",
+      "jobs": 22,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Hex",
+      "ats": "ashby",
+      "token": "hex",
+      "jobs": 39,
+      "intern_jobs": 2
+    },
+    {
+      "company": "Hive",
+      "ats": "lever",
+      "token": "hive",
+      "jobs": 72,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Instacart",
+      "ats": "greenhouse",
+      "token": "instacart",
+      "jobs": 96,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Linear",
+      "ats": "ashby",
+      "token": "linear",
+      "jobs": 31,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Lovable",
+      "ats": "ashby",
+      "token": "lovable",
+      "jobs": 80,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Lyft",
+      "ats": "greenhouse",
+      "token": "lyft",
+      "jobs": 170,
+      "intern_jobs": 20
+    },
+    {
+      "company": "Mercury",
+      "ats": "greenhouse",
+      "token": "mercury",
+      "jobs": 76,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Miro",
+      "ats": "ashby",
+      "token": "miro",
+      "jobs": 18,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Mistral AI",
+      "ats": "ashby",
+      "token": "mistral.ai",
+      "jobs": 229,
+      "intern_jobs": 5
+    },
+    {
+      "company": "Modal",
+      "ats": "ashby",
+      "token": "modal",
+      "jobs": 43,
+      "intern_jobs": 1
+    },
+    {
+      "company": "MongoDB",
+      "ats": "greenhouse",
+      "token": "mongodb",
+      "jobs": 366,
+      "intern_jobs": 6
+    },
+    {
+      "company": "Navan",
+      "ats": "greenhouse",
+      "token": "tripactions",
+      "jobs": 224,
+      "intern_jobs": 1
+    },
+    {
+      "company": "Notion",
+      "ats": "ashby",
+      "token": "notion",
+      "jobs": 148,
+      "intern_jobs": 4
+    },
+    {
+      "company": "Nuro",
+      "ats": "greenhouse",
+      "token": "nuro",
+      "jobs": 95,
+      "intern_jobs": 3
+    },
+    {
+      "company": "OfferUp",
+      "ats": "greenhouse",
+      "token": "offerup",
+      "jobs": 4,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Okta",
+      "ats": "greenhouse",
+      "token": "okta",
+      "jobs": 387,
+      "intern_jobs": 0
+    },
+    {
+      "company": "OpenAI",
+      "ats": "ashby",
+      "token": "openai",
+      "jobs": 813,
+      "intern_jobs": 8
+    },
+    {
+      "company": "Outreach",
+      "ats": "lever",
+      "token": "outreach",
+      "jobs": 19,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Palantir",
+      "ats": "lever",
+      "token": "palantir",
+      "jobs": 299,
+      "intern_jobs": 85
+    },
+    {
+      "company": "Parallel Systems",
+      "ats": "greenhouse",
+      "token": "parallel",
+      "jobs": 20,
+      "intern_jobs": 3
+    },
+    {
+      "company": "Perplexity",
+      "ats": "ashby",
+      "token": "perplexity",
+      "jobs": 138,
+      "intern_jobs": 6
+    },
+    {
+      "company": "Pinecone",
+      "ats": "ashby",
+      "token": "pinecone",
+      "jobs": 8,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Pinterest",
+      "ats": "greenhouse",
+      "token": "pinterest",
+      "jobs": 170,
+      "intern_jobs": 16
+    },
+    {
+      "company": "Plaid",
+      "ats": "ashby",
+      "token": "plaid",
+      "jobs": 132,
+      "intern_jobs": 1
+    },
+    {
+      "company": "Qualtrics",
+      "ats": "greenhouse",
+      "token": "qualtrics",
+      "jobs": 95,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Ramp",
+      "ats": "ashby",
+      "token": "ramp",
+      "jobs": 171,
+      "intern_jobs": 7
+    },
+    {
+      "company": "Reddit",
+      "ats": "greenhouse",
+      "token": "reddit",
+      "jobs": 163,
+      "intern_jobs": 2
+    },
+    {
+      "company": "Replit",
+      "ats": "ashby",
+      "token": "replit",
+      "jobs": 34,
+      "intern_jobs": 1
+    },
+    {
+      "company": "Robinhood",
+      "ats": "greenhouse",
+      "token": "robinhood",
+      "jobs": 160,
+      "intern_jobs": 9
+    },
+    {
+      "company": "Roblox",
+      "ats": "greenhouse",
+      "token": "roblox",
+      "jobs": 268,
+      "intern_jobs": 4
+    },
+    {
+      "company": "Rover",
+      "ats": "lever",
+      "token": "rover",
+      "jobs": 34,
+      "intern_jobs": 2
+    },
+    {
+      "company": "Runway",
+      "ats": "ashby",
+      "token": "runway-ml",
+      "jobs": 48,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Samsara",
+      "ats": "greenhouse",
+      "token": "samsara",
+      "jobs": 326,
+      "intern_jobs": 19
+    },
+    {
+      "company": "Scale AI",
+      "ats": "greenhouse",
+      "token": "scaleai",
+      "jobs": 170,
+      "intern_jobs": 8
+    },
+    {
+      "company": "Sierra",
+      "ats": "ashby",
+      "token": "sierra",
+      "jobs": 220,
+      "intern_jobs": 9
+    },
+    {
+      "company": "Smartsheet",
+      "ats": "greenhouse",
+      "token": "smartsheet",
+      "jobs": 80,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Snowflake",
+      "ats": "ashby",
+      "token": "snowflake",
+      "jobs": 366,
+      "intern_jobs": 8
+    },
+    {
+      "company": "Stripe",
+      "ats": "greenhouse",
+      "token": "stripe",
+      "jobs": 746,
+      "intern_jobs": 40
+    },
+    {
+      "company": "Supabase",
+      "ats": "ashby",
+      "token": "supabase",
+      "jobs": 68,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Together AI",
+      "ats": "greenhouse",
+      "token": "togetherai",
+      "jobs": 88,
+      "intern_jobs": 15
+    },
+    {
+      "company": "Twilio",
+      "ats": "greenhouse",
+      "token": "twilio",
+      "jobs": 132,
+      "intern_jobs": 3
+    },
+    {
+      "company": "Vercel",
+      "ats": "greenhouse",
+      "token": "vercel",
+      "jobs": 91,
+      "intern_jobs": 3
+    },
+    {
+      "company": "Verkada",
+      "ats": "greenhouse",
+      "token": "verkada",
+      "jobs": 335,
+      "intern_jobs": 10
+    },
+    {
+      "company": "Watershed",
+      "ats": "ashby",
+      "token": "watershed",
+      "jobs": 41,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Waymo",
+      "ats": "greenhouse",
+      "token": "waymo",
+      "jobs": 372,
+      "intern_jobs": 68
+    },
+    {
+      "company": "Webflow",
+      "ats": "ashby",
+      "token": "webflow",
+      "jobs": 19,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Writer",
+      "ats": "ashby",
+      "token": "writer",
+      "jobs": 46,
+      "intern_jobs": 0
+    },
+    {
+      "company": "Zoox",
+      "ats": "lever",
+      "token": "zoox",
+      "jobs": 227,
+      "intern_jobs": 14
+    }
+  ],
+  "unsupported": [
+    {
+      "company": "Auth0",
+      "ats": "okta (acquired; covered by Okta greenhouse board)"
+    },
+    {
+      "company": "Avalara",
+      "ats": "icims"
+    },
+    {
+      "company": "Blue Origin",
+      "ats": "workday"
+    },
+    {
+      "company": "Convoy",
+      "ats": "defunct (shut down 2023)"
+    },
+    {
+      "company": "F5",
+      "ats": "workday"
+    },
+    {
+      "company": "HashiCorp",
+      "ats": "ibm (acquired)"
+    },
+    {
+      "company": "Hugging Face",
+      "ats": "workable"
+    },
+    {
+      "company": "Icertis",
+      "ats": "oracle"
+    },
+    {
+      "company": "Remitly",
+      "ats": "workday"
+    },
+    {
+      "company": "Retool",
+      "ats": "gem"
+    },
+    {
+      "company": "Rippling",
+      "ats": "rippling"
+    },
+    {
+      "company": "Snap",
+      "ats": "workday"
+    },
+    {
+      "company": "Tableau",
+      "ats": "workday (Salesforce)"
+    },
+    {
+      "company": "Unity",
+      "ats": "workday"
+    },
+    {
+      "company": "Zillow",
+      "ats": "workday"
+    }
+  ],
+  "not_found": [
+    "Canva",
+    "Confluent",
+    "Expedia",
+    "Grammarly",
+    "Highspot",
+    "Redfin"
+  ]
+}

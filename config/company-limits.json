@@ -1,0 +1,4 @@
+[
+  {"company": "Databricks", "max": 1, "days": 30},
+  {"company": "Salesforce", "max": 3, "days": 365}
+]
