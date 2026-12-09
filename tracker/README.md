@@ -1,11 +1,13 @@
 # Internship Desk (artifact)
 
-Source for the claude.ai artifact: a Summer 2027 internship tracker and daily
-ranked feed. The published artifact's URL is not stored in the repo; scripts
-and the daily routine read it from the `DESK_ARTIFACT_URL` environment variable.
+Source for the claude.ai artifact: an internship tracker and daily ranked
+feed for one season (`SEASON` in `src/01-core.js`). Setup, from build to the
+daily run: [docs/desk-setup.md](../docs/desk-setup.md). The published
+artifact's URL is not stored in the repo; scripts and the daily routine read
+it from the `DESK_ARTIFACT_URL` environment variable.
 
 ```bash
-tracker/build.sh   # src/* → internship-desk.html (the published file)
+tracker/build.sh   # src/* → internship-desk.html (the published file, git-ignored)
 ```
 
 React 18 + htm from the CDN, no build tooling. `src/` is concatenated in
@@ -27,6 +29,9 @@ order: `head.html`, `styles.css`, then `01-core.js` … `05-tune.js`.
   Resume Studio `library.json` or CSV, and CSV/JSON export.
 
 ## Database (artifact `db`)
+Declared by `capabilities.json` (db with its access rules, plus `sample`,
+`user` and `downloads`).
+
 | path | written by | shape |
 |---|---|---|
 | `apps/<id>` | page | application: status, furthest, events[], interviews[], contacts[], … |

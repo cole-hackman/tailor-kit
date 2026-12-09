@@ -128,3 +128,10 @@ master. From here on, the masters are frozen: tailor in variants.
 4. Check it: `python3 scripts/mailsync.py check` prints `ok`.
 
 No IDs or tokens belong in the repo. `.env` is git-ignored.
+
+## 8. Optional: the Desk
+
+A private claude.ai artifact that tracks your applications, ranks new postings
+each morning and queues roles for `/tailor`. Claude only; skip it with another
+agent. Build, publish and schedule it per
+[docs/desk-setup.md](docs/desk-setup.md).

@@ -205,9 +205,10 @@ salary-negotiation-prep, tech-resume-optimizer.
 Microsoft Entra app registration with delegated Mail.Read. Steps in
 [docs/mailcode-setup.md](docs/mailcode-setup.md); variables in `.env.example`.
 
-**The Desk.** A claude.ai artifact that queues roles for `/tailor`. Source in
-`tracker/`; contract in `docs/contracts/desk-requests.md`. Skip it and use
-`/tailor-new`.
+**The Desk.** A claude.ai artifact that tracks applications, ranks new
+postings each morning and queues roles for `/tailor`. Setup in
+[docs/desk-setup.md](docs/desk-setup.md); source in `tracker/`. Claude only:
+with Codex or another agent, skip it and use `/tailor-new`.
 
 **The Electron app.** `cd app && npm install && npm run dev`. A LaTeX editor
 with a PDF preview and a job-capture Chrome extension (`app/extension/`). It

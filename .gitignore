@@ -24,3 +24,4 @@ applications/.tracker.lock
 applications/private/
 scripts/jobfeed/secrets/
 scripts/jobfeed/runs/
+tracker/internship-desk.html

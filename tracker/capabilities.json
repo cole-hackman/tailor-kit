@@ -1,0 +1,12 @@
+{
+  "db": {
+    "rules": [
+      { "path": "code", "read": "view", "write": "owner" },
+      { "path": "secrets", "read": "owner", "write": "owner" },
+      { "path": "requests", "read": "owner", "write": "owner" }
+    ]
+  },
+  "downloads": {},
+  "sample": {},
+  "user": {}
+}
