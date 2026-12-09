@@ -444,7 +444,7 @@ DEFAULT_PREFS = {
     # Tracker page settings (read by the page, carried here so one doc holds
     # every preference).
     "weeklyGoal": 15,
-    "reapplyRules": [{"company": "Databricks", "max": 1, "days": 30}, {"company": "Salesforce", "max": 3, "days": 365}],
+    "reapplyRules": [],
     "ghostDays": 21,
     "followUpDays": 7,
 }

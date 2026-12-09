@@ -163,7 +163,7 @@ function WeeklyReview({ S, dims }) {
         breakdowns: dims.map((d) => ({ dimension: d.title, rows: d.rows.map((r) => ({ group: r.label, applied: r.n, responseRatePct: r.resp, interviewRatePct: r.intv })) })),
         last14Days: recent.slice(0, 40),
       };
-      const r = await sample(`You're coaching a CS undergrad (class of 2027) through a Summer 2027 internship search. Review their numbers and write a short weekly review:
+      const r = await sample(`You're coaching a student through a ${SEASON} internship search. Review their numbers and write a short weekly review:
 - Two or three observations grounded in the data (cite the numbers; say when a sample is too small to conclude anything).
 - Three concrete actions for next week, most important first.
 Plain text, under 220 words, no headers beyond "Observations" and "Next week".

@@ -2,6 +2,10 @@
 const { useState, useEffect, useMemo, useRef, useCallback, useSyncExternalStore, Fragment } = React;
 const html = htm.bind(React.createElement);
 
+// The hiring season the Desk tracks. The ranker has its own copy: see
+// docs/desk-setup.md "Changing the season".
+const SEASON = "Summer 2027";
+
 const STAGES = [
   { key: "saved", label: "Saved", short: "Saved", rank: 0, open: true },
   { key: "applied", label: "Applied", short: "Applied", rank: 1, open: true },
@@ -53,9 +57,9 @@ const SKIP_REASONS = [
 const ATS_LABEL = { greenhouse: "Greenhouse", ashby: "Ashby", lever: "Lever", workday: "Workday", smartrecruiters: "SmartRecruiters", icims: "iCIMS", oracle: "Oracle", workable: "Workable", jobvite: "Jobvite", eightfold: "Eightfold", successfactors: "SuccessFactors" };
 
 const DEFAULT_PREFS = {
-  // Company caps on applications (example: Databricks one per 30 days, Salesforce
-  // three roles per 12 months). The Agenda shows when each opens up again.
-  reapplyRules: [{ company: "Databricks", max: 1, days: 30 }, { company: "Salesforce", max: 3, days: 365 }],
+  // Company caps on applications, e.g. { company: "Example Co", max: 1, days: 30 }
+  // for one application per 30 days. The Agenda shows when each opens up again.
+  reapplyRules: [],
   familyWeights: { pm: 1, product_eng: 1, swe: 1, swe_ai: 0.9, data_eng: 0.75, research: 0.6, data_sci: 0.6, security: 0.5, qa: 0.4, quant: 0.45, other: 0.25, hardware: 0, business: 0 },
   locations: [
     { match: "Portland", weight: 1 }, { match: "Beaverton", weight: 1 }, { match: "Hillsboro", weight: 1 },

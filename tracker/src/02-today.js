@@ -164,7 +164,7 @@ function TodayHead({ feed, dates, feedDate, summary }) {
   return html`<div className="view-head">
     <div>
       <h1>${fmtDate(d, { weekday: "long", month: "long", day: "numeric" })}</h1>
-      <div className="sub">${summary || "Summer 2027 picks, ranked against your resumes and what you've skipped or applied to."}</div>
+      <div className="sub">${summary || `${SEASON} picks, ranked against your resumes and what you've skipped or applied to.`}</div>
     </div>
     ${dates && dates.length > 1 && html`<select id="feed-date" className="input" aria-label="Earlier rankings" style=${{ width: "auto" }} value=${feedDate || ""} onChange=${(e) => selectFeed(e.target.value)}>
       ${dates.map((x) => html`<option key=${x} value=${x}>${fmtDate(dateFromKey(x), { weekday: "short", month: "short", day: "numeric" })}${x === localDateKey() ? " (today)" : ""}</option>`)}
@@ -175,7 +175,7 @@ function TodayHead({ feed, dates, feedDate, summary }) {
 function FeedEmpty({ kind }) {
   return html`<${Empty} title=${kind === "absent" ? "Your daily picks appear here" : "No ranking has run yet"}>
     ${kind === "absent"
-      ? "Each morning a scheduled run pulls every open Summer 2027 internship, reads the job descriptions, and ranks the best 25 for you here."
+      ? `Each morning a scheduled run pulls every open ${SEASON} internship, reads the job descriptions, and ranks the best 25 for you here.`
       : "The daily run writes its first ranking around 5:15 AM Pacific. Until then you can track applications in the Pipeline tab."}
   <//>`;
 }

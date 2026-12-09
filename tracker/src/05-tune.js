@@ -266,7 +266,7 @@ function App() {
   const badge = { today: feedNew || null, pipeline: openCount || null, agenda: ag.attention || null };
   return html`<div className="shell">
     <nav className="rail" aria-label="Views">
-      <div className="brand"><b>Internship Desk</b><span>Summer 2027 · Example State '27</span></div>
+      <div className="brand"><b>Internship Desk</b><span>${SEASON}</span></div>
       <div className="nav">
         ${VIEWS.map((v) => html`<a key=${v.key} href=${"#" + v.key} aria-current=${route === v.key ? "page" : undefined}>
           <span>${v.label}</span>${badge[v.key] ? html`<span className=${cx("count", (v.key === "today" || v.key === "agenda") && "hot")}>${badge[v.key]}</span>` : null}</a>`)}
