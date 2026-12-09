@@ -231,7 +231,7 @@ predates the catalog pipeline and doesn't read the catalog.
 
 ---
 
-## 📄 Third-party code
+## 📄 License
 
-Pieces ported from other MIT-licensed projects carry their notices in
+[MIT](LICENSE). Pieces ported from other MIT-licensed projects carry their notices in
 [docs/third-party/](docs/third-party/).
