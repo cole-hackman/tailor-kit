@@ -25,3 +25,6 @@ applications/private/
 scripts/jobfeed/secrets/
 scripts/jobfeed/runs/
 tracker/internship-desk.html
+
+# Python environment made by scripts/check.sh
+.venv/
