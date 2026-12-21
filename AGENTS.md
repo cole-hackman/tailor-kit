@@ -79,3 +79,21 @@ output trustworthy; follow them even when a shortcut looks harmless.
 - In your report: the master used, every bullet reordered or reworded with its
   catalog ID, confirmation that no fact came from outside the catalog, and any
   posting requirement the catalog can't support (say so; don't write it).
+
+## Ship policy (default set 2026-12-21; maintainer to edit)
+
+For work on this repository's own code and docs, not for a candidate's run.
+This repository is public.
+
+- Without asking: commit, push a branch, open a PR, and merge it once the
+  required `check` job is green.
+- Ask first: anything that sends email or submits an application (rule 9 still
+  applies: never click Submit); publishing a release; secrets; changes to
+  `resumes/master/`, `resumes/catalog.md` or `config/candidate.json`.
+- Never: commit personal or private application data (real names of employers
+  applied to, contact details, application records, a real candidate's output);
+  force-push to `main`.
+- Deploys: nothing deploys from this repo.
+- State file: `STATE.md`, 60 lines or fewer. Read it at session start. It is
+  public too.
+- Checks: `bash scripts/check.sh`.
